@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1310"
+   LastUpgradeVersion = "2730"
    wasCreatedForAppExtension = "YES"
    version = "1.3">
    <BuildAction
@@ -18,7 +18,7 @@
                BlueprintIdentifier = "6829204921576AB200EC5EEC"
                BuildableName = "SafariExtension.appex"
                BlueprintName = "SafariExtension"
-               ReferencedContainer = "container:autoreload.xcodeproj">
+               ReferencedContainer = "container:AutoReload.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -32,7 +32,7 @@
                BlueprintIdentifier = "6829201621576A3000EC5EEC"
                BuildableName = "Auto Reload.app"
                BlueprintName = "Auto Reload"
-               ReferencedContainer = "container:autoreload.xcodeproj">
+               ReferencedContainer = "container:AutoReload.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -43,6 +43,16 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "686FA8C830C5D753005A9165"
+               BuildableName = "AutoReloadCoreTests.xctest"
+               ReferencedContainer = "container:AutoReload.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
@@ -65,7 +75,7 @@
             BlueprintIdentifier = "6829201621576A3000EC5EEC"
             BuildableName = "Auto Reload.app"
             BlueprintName = "Auto Reload"
-            ReferencedContainer = "container:autoreload.xcodeproj">
+            ReferencedContainer = "container:AutoReload.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </LaunchAction>
@@ -75,6 +85,7 @@
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
       debugDocumentVersioning = "YES"
+      askForAppToLaunch = "Yes"
       launchAutomaticallySubstyle = "2">
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
@@ -83,7 +94,7 @@
             BlueprintIdentifier = "6829201621576A3000EC5EEC"
             BuildableName = "Auto Reload.app"
             BlueprintName = "Auto Reload"
-            ReferencedContainer = "container:autoreload.xcodeproj">
+            ReferencedContainer = "container:AutoReload.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

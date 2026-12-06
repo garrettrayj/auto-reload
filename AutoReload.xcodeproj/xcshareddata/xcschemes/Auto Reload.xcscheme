@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1310"
+   LastUpgradeVersion = "2730"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -17,7 +17,7 @@
                BlueprintIdentifier = "6829201621576A3000EC5EEC"
                BuildableName = "Auto Reload.app"
                BlueprintName = "Auto Reload"
-               ReferencedContainer = "container:autoreload.xcodeproj">
+               ReferencedContainer = "container:AutoReload.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -35,17 +35,27 @@
                BlueprintIdentifier = "6829202821576A3200EC5EEC"
                BuildableName = "AutoReloadTests.xctest"
                BlueprintName = "AutoReloadTests"
-               ReferencedContainer = "container:autoreload.xcodeproj">
+               ReferencedContainer = "container:AutoReload.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "6829203321576A3200EC5EEC"
+               BlueprintIdentifier = "686FA8E030C5D757005A9165"
                BuildableName = "AutoReloadUITests.xctest"
                BlueprintName = "AutoReloadUITests"
-               ReferencedContainer = "container:autoreload.xcodeproj">
+               ReferencedContainer = "container:AutoReload.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "686FA8C830C5D753005A9165"
+               BuildableName = "AutoReloadCoreTests.xctest"
+               ReferencedContainer = "container:AutoReload.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -67,7 +77,7 @@
             BlueprintIdentifier = "6829201621576A3000EC5EEC"
             BuildableName = "Auto Reload.app"
             BlueprintName = "Auto Reload"
-            ReferencedContainer = "container:autoreload.xcodeproj">
+            ReferencedContainer = "container:AutoReload.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -84,7 +94,7 @@
             BlueprintIdentifier = "6829201621576A3000EC5EEC"
             BuildableName = "Auto Reload.app"
             BlueprintName = "Auto Reload"
-            ReferencedContainer = "container:autoreload.xcodeproj">
+            ReferencedContainer = "container:AutoReload.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
