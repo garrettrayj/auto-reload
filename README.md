@@ -5,7 +5,7 @@ Auto Reload
 
 Auto Reload is a Safari extension for automatically refreshing tabs with recurring timers.
 
-<img src="AppPreview.png" height="270" width="480" alt="Auto Reload Thumbnail" />
+<img src="AppPreview.png" height="300" width="480" alt="Auto Reload Thumbnail" />
 
 The main focus is providing said functionality with as few "add-on" side effects as possible.
 There is no JavaScript, the interface is all native macOS controls, and no website permissions are required.
